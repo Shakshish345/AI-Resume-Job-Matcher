@@ -1,0 +1,34 @@
+
+Python
+SQL
+Java
+C++
+JavaScript
+Machine Learning
+Deep Learning
+Natural Language Processing
+NLP
+Generative AI
+LLM
+RAG
+LangChain
+Prompt Engineering
+TensorFlow
+PyTorch
+Scikit-learn
+Pandas
+NumPy
+Flask
+FastAPI
+Streamlit
+Git
+GitHub
+Docker
+AWS
+Azure
+MySQL
+MongoDB
+Apache Spark
+PySpark
+ETL
+REST API

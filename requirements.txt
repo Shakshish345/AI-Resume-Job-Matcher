@@ -1,0 +1,11 @@
+streamlit
+pdfplumber
+spacy
+sentence-transformers
+scikit-learn
+numpy
+python-dotenv
+groq
+plotly
+python-docx
+reportlab
